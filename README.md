@@ -1,6 +1,6 @@
 # Brain Tumor MRI Segmentation using U-Net
 
-<a href="(https://neuroscan-mri-prithika2012.streamlit.app/)"><img src="https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"></a>
+<a href="https://neuroscan-mri-prithika2012.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"></a>
 <a href="https://colab.research.google.com/github/Prithika2012/brain-tumor-mri-segmentation/blob/main/notebooks/train_and_export_unet.ipynb"><img src="https://img.shields.io/badge/Open%20in-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Open In Colab"></a>
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
 <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"></a>
@@ -20,7 +20,7 @@ Pixel-level brain tumor segmentation from multi-channel FLAIR MRI slices using a
 ## Quickstart (Run Locally)
 
 ```bash
-git clone https://github.com/Prithika2012/brain-tumor-mri-segmentation.git
+git clone [https://github.com/Prithika2012/brain-tumor-mri-segmentation.git](https://github.com/Prithika2012/brain-tumor-mri-segmentation.git)
 cd brain-tumor-mri-segmentation
 pip install -r requirements.txt
 streamlit run app.py
