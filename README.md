@@ -1,6 +1,6 @@
 # Brain Tumor MRI Segmentation using U-Net
 
-<a href="[YOUR_STREAMLIT_APP_URL]"><img src="https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"></a>
+<a href="(https://neuroscan-mri-prithika2012.streamlit.app/)"><img src="https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"></a>
 <a href="https://colab.research.google.com/github/Prithika2012/brain-tumor-mri-segmentation/blob/main/notebooks/train_and_export_unet.ipynb"><img src="https://img.shields.io/badge/Open%20in-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Open In Colab"></a>
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
 <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"></a>
@@ -8,7 +8,7 @@
 
 Pixel-level brain tumor segmentation from multi-channel FLAIR MRI slices using a 4-stage **U-Net** architecture trained with **BCE + Dice Loss** and strict **patient-level** train/validation/test splitting.
 
-> **Try it in your browser:** Open the [Live Streamlit Demo]([YOUR_STREAMLIT_APP_URL]) to upload a brain MRI slice (or pick a built-in sample), adjust the segmentation threshold, and inspect the predicted tumor mask and area percentage.
+> **Try it in your browser:** Open the [Live Streamlit Demo](https://neuroscan-mri-prithika2012.streamlit.app/) to upload a brain MRI slice (or pick a built-in sample), adjust the segmentation threshold, and inspect the predicted tumor mask and area percentage.
 
 ## Key Engineering Highlights
 
